@@ -1,1 +1,104 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A little birthday page</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #101010;
+  color: #f1eee8;
+  font-family: Georgia, serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.container {
+  padding: 30px;
+  max-width: 500px;
+}
+
+.small {
+  letter-spacing: 5px;
+  color: #aaa;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: 42px;
+  font-weight: normal;
+  margin: 30px 0;
+}
+
+p {
+  color: #bdbdbd;
+  line-height: 2;
+}
+
+button {
+  background: transparent;
+  color: white;
+  border: 1px solid #777;
+  padding: 14px 28px;
+  margin-top: 25px;
+  font-family: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  display: none;
+  margin-top: 30px;
+  animation: fade 2s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="small">30 DECEMBER</div>
+
+  <h1>Happy Birthday</h1>
+
+  <p>A little something for your special day.</p>
+
+  <button onclick="openGift()">Open your gift ✦</button>
+
+  <div id="message">
+    <p>
+      Some memories will always be a part of our story.
+      I hope your new year is filled with beautiful moments,
+      peace and happiness.
+    </p>
+
+    <p>Happy Birthday.</p>
+  </div>
+
+</div>
+
+<script>
+function openGift() {
+  document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
+
